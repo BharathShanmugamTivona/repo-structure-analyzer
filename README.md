@@ -1,4 +1,3 @@
-````md
 # 📁 Repo Structure Analyzer
 
 A simple Python utility that scans a project directory and generates a structured view of all files and folders. It is useful for sharing project architecture with AI tools, documentation, or team collaboration.
