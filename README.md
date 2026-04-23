@@ -109,10 +109,3 @@ project/
 * Team onboarding and project overview
 
 ---
-
-## 📜 License
-
-MIT License — free to use and modify.
-
-```
-```
